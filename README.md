@@ -10,3 +10,6 @@
 
 1. [ ] LabConfigの型定義でNull許容になっている部分があるが、それは本当にNull許容なのか？
 2. [ ] 1つ目と同じく全体的に型定義とその呼び出し元の型エラーの修正
+
+## デプロイ
+https://physics-problems.vercel.app/
